@@ -4,7 +4,7 @@ A small office adventure built as a single HTML file. Arrive without your badge,
 
 The page opens directly into the game. The public HTML contains configuration placeholders so you can adapt it to your own site.
 
-![The office game starting in reception, with the player and Nora visible.](screenshots/reception.png)
+<img width="1278" height="608" alt="recepcionist" src="https://github.com/user-attachments/assets/44df0731-5f1d-46db-924b-95d55d014b8e" />
 
 ## What is included
 
